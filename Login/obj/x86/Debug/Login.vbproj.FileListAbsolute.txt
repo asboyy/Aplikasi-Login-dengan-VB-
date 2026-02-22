@@ -9,3 +9,6 @@ D:\MATERI KULIAH\SEMESTER 4\Software Arsitektur\Login\Login\bin\Debug\Login.xml
 D:\MATERI KULIAH\SEMESTER 4\Software Arsitektur\Login\Login\obj\x86\Debug\Login.exe
 D:\MATERI KULIAH\SEMESTER 4\Software Arsitektur\Login\Login\obj\x86\Debug\Login.xml
 D:\MATERI KULIAH\SEMESTER 4\Software Arsitektur\Login\Login\obj\x86\Debug\Login.pdb
+D:\Progam Visual Basic\Login\Login\obj\x86\Debug\Login.exe
+D:\Progam Visual Basic\Login\Login\obj\x86\Debug\Login.xml
+D:\Progam Visual Basic\Login\Login\obj\x86\Debug\Login.pdb
